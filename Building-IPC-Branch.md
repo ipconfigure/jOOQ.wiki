@@ -1,3 +1,3 @@
 Build steps:
-* Checkout v3.9.6-ipc (tag)
+* Checkout v3.11.11-ipc (tag)
 * From jOOQ child project: `mvn package`
